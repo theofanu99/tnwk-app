@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "554060832629",
+    "project_id": "ews-tnwk-theofanu-2026",
+    "storage_bucket": "ews-tnwk-theofanu-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:554060832629:android:a883b3e3702bccaba1bd3c",
+        "android_client_info": {
+          "package_name": "com.example.ews_tnwk_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZFtFIq6ClbhiRLmvds47sAk7t1DNQ3II"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
