@@ -163,7 +163,7 @@ build/app/outputs/flutter-apk/app-release.apk
 Base URL
 
 ```
-http://10.0.2.2:5000/api 
+https://api-tnwk-device.psti-ubl.id/api
 ```
 
 ### Authentication
@@ -221,6 +221,8 @@ The backend performs the following tasks:
 
 ## Screenshots
 
+### Citizen (Warga)
+
 <table>
   <tr>
     <td align="center"><b>Login</b></td>
@@ -231,20 +233,42 @@ The backend performs the following tasks:
     <td><img src="assets/REGISTER-APP.png" width="250"/></td>
   </tr>
   <tr>
+    <td align="center"><b>Dashboard</b></td>
     <td align="center"><b>Report Page</b></td>
-    <td align="center"><b>Report History</b></td>
   </tr>
   <tr>
+    <td><img src="assets/DASHBOARD-WARGA.png" width="250"/></td>
     <td><img src="assets/REPORT-APP.png" width="250"/></td>
-    <td><img src="assets/HISTORY-APP.png" width="250"/></td>
   </tr>
   <tr>
+    <td align="center"><b>Report History</b></td>
     <td align="center"><b>Profile</b></td>
-    <td></td>
   </tr>
   <tr>
+    <td><img src="assets/HISTORY-APP.png" width="250"/></td>
     <td><img src="assets/PROFILE-APP.png" width="250"/></td>
-    <td></td>
+  </tr>
+</table>
+
+### Officer (Petugas)
+
+<table>
+  <tr>
+    <td align="center"><b>Dashboard</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/DASHBOARD-PETUGAS.png" width="250"/></td>
+  </tr>
+</table>
+
+### Administrator
+
+<table>
+  <tr>
+    <td align="center"><b>Dashboard</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/DASHBOARD-ADMIN.png" width="250"/></td>
   </tr>
 </table>
 
