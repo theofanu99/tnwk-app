@@ -221,16 +221,32 @@ The backend performs the following tasks:
 
 ## Screenshots
 
-The following screenshots can be added to this section:
-
-- Login
-- Register
-- Dashboard
-- Report Page
-- Report History
-- Panic Button
-- Device Monitoring
-- Profile
+<table>
+  <tr>
+    <td align="center"><b>Login</b></td>
+    <td align="center"><b>Register</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/LOGIN-APP.png" width="250"/></td>
+    <td><img src="assets/REGISTER-APP.png" width="250"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Report Page</b></td>
+    <td align="center"><b>Report History</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/REPORT-APP.png" width="250"/></td>
+    <td><img src="assets/HISTORY-APP.png" width="250"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Profile</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><img src="assets/PROFILE-APP.png" width="250"/></td>
+    <td></td>
+  </tr>
+</table>
 
 ---
 
