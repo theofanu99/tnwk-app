@@ -283,7 +283,3 @@ Bachelor of Informatics Engineering
 Universitas Bandar Lampung
 
 ---
-
-## License
-
-This project was developed for academic research purposes as part of an undergraduate thesis.
