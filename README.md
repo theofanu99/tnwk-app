@@ -163,7 +163,7 @@ build/app/outputs/flutter-apk/app-release.apk
 Base URL
 
 ```
-https://api-tnwk-device.psti-ubl.id/api
+http://10.0.2.2:5000/api 
 ```
 
 ### Authentication
